@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Port Halvard PD Case File: The Only Witness</title>
+<meta name="description" content="The online case file for The Only Witness, a Detective Maren Holt thriller by Reena Luiz. A work of fiction.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #0b0f14; --panel: #131a22; --line: #24303c; --text: #d9e2e8; --muted: #8fa3b0; --accent: #8B7CF6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 Georgia, "Times New Roman", serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 16px 60px; }
+  .band { font-family: "Bebas Neue", Impact, sans-serif; letter-spacing: .14em; color: var(--accent); font-size: 15px; margin: 0; }
+  h1, h2 { font-family: "Bebas Neue", Impact, sans-serif; font-weight: 400; letter-spacing: .02em; line-height: 1; color: #fff; }
+  h1 { font-size: clamp(44px, 11vw, 76px); margin: 6px 0 4px; }
+  h2 { font-size: 34px; margin: 0 0 10px; }
+  h3 { font-family: "Bebas Neue", Impact, sans-serif; font-weight: 400; color: var(--accent); letter-spacing: .06em; font-size: 20px; margin: 0 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 22px; font-style: italic; }
+  .stamp { display: inline-block; border: 2px solid var(--accent); color: var(--accent); padding: 2px 10px;
+            font-family: "Bebas Neue", Impact, sans-serif; letter-spacing: .12em; transform: rotate(-2deg); }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 22px 20px; margin: 22px 0; }
+  .warn { border-color: var(--accent); }
+  .vote { display: block; width: 100%; text-align: left; margin: 8px 0; padding: 12px 14px; background: #0e141b; color: var(--text);
+           border: 1px solid var(--line); border-radius: 8px; font: inherit; cursor: pointer; }
+  .vote:hover, .vote[aria-pressed="true"] { border-color: var(--accent); color: #fff; }
+  .reply { margin-top: 14px; padding: 14px 16px; border-left: 3px solid var(--accent); background: #0e141b; }
+  .reply p { margin: 0 0 10px; }
+  .said { font-family: "Bebas Neue", Impact, sans-serif; color: var(--accent); letter-spacing: .08em; font-size: 20px; }
+  figure { margin: 16px 0; }
+  figure img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); display: block; background: #fff; }
+  figure.narrow img { max-width: 380px; margin: 0 auto; }
+  figcaption { color: var(--muted); font-size: 14.5px; margin-top: 6px; }
+  .cta { display: inline-block; margin-top: 12px; background: var(--accent); color: #fff; text-decoration: none;
+          font-family: "Bebas Neue", Impact, sans-serif; letter-spacing: .08em; font-size: 22px; padding: 8px 18px; border-radius: 6px; }
+  .cta:hover { background: #fff; color: #140f2e; }
+  .note { color: var(--muted); font-size: 14.5px; }
+  .calls { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0; }
+  @media (max-width: 640px) { .calls { grid-template-columns: 1fr; } }
+  .call { background: #0e141b; border: 1px solid var(--line); border-radius: 8px; padding: 12px 12px 4px; min-width: 0; }
+  .tx { font: 13px/1.45 Menlo, Consolas, monospace; margin: 0 0 10px; color: #fff; }
+  .ln { padding-left: 2ch; text-indent: -2ch; margin-bottom: 3px; }
+  .ln b { color: var(--muted); font-weight: 400; }
+  code { font: 14px Menlo, Consolas, monospace; color: #fff; background: #0e141b; padding: 1px 5px; border-radius: 4px; }
+  footer { color: var(--muted); font-size: 13.5px; text-align: center; margin-top: 36px; line-height: 1.7; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="band">Port Halvard Police Department · Case # PHPD-27-01388</p>
+  <h1>The Only Witness</h1>
+  <p class="sub">A Detective Maren Holt Thriller by Reena Luiz · Book 4 · a work of fiction</p>
+  <span class="stamp">Case file · Reader access</span>
+
+  <section class="warn">
+    <h2>Before you go further</h2>
+    <p>This file follows the book. The first vote is for readers who've reached the end of Chapter 21; the second, Chapter 31.
+    Nothing on this page names the killer. Everything here is fiction: Port Halvard, The Lantern, Morrow Labs, the app and everyone in them are made up.</p>
+  </section>
+
+  <section>
+    <h2>Who's rewriting the witness?</h2>
+    <p>The only thing in the room with Glen Aasland was the app he called Joyce. Since Sunday afternoon, somebody has been changing what it remembers,
+    one line at a time. Who?</p>
+    <button class="vote" data-target="r-rewrite-courtney">Courtney Fagerlund</button>
+<button class="vote" data-target="r-rewrite-tyler">Tyler Lusk</button>
+<button class="vote" data-target="r-rewrite-megan">Megan Aasland</button>
+<button class="vote" data-target="r-rewrite-rudy">Rudy Panganiban</button>
+<button class="vote" data-target="r-rewrite-brandon">Brandon Teague</button>
+<button class="vote" data-target="r-rewrite-else">Someone else</button>
+<div class="reply" id="r-rewrite-courtney" hidden><p class="said">You said: Courtney Fagerlund</p><p>Sarada Nair is cross-legged on her lab stool, scrolling the cache log with one finger.</p>
+<p>"She runs Trust and Safety. She wrote half the policy that says nobody touches a user's conversation." She scrolls back up. "Which means she knows every door in that policy, and which ones lock." A pause. "Here's my problem. VPs don't push buttons. They have people for buttons. If a VP pushed these buttons herself, on a Sunday, for four hours, she was scared of something a lot bigger than a dead man in Port Halvard." She closes the log. "Find out what she was scared of. Then you'll know if it was her."</p></div>
+<div class="reply" id="r-rewrite-tyler" hidden><p class="said">You said: Tyler Lusk</p><p>Mason Tully is eating a sandwich in his car in the radio station lot, engine running for the heat.</p>
+<p>"The guy whose job is to read them." He chews. "Yeah. I'd look at him too. Somebody at my app's company has been reading everything I say to mine for a year. I don't know his name. I think about him a lot." He brushes crumbs off the wheel. "But reading's different. You can read a whole life and never get to touch a word of it. That's half of what makes you crazy, I bet." He looks at the dashboard. "Ask what he could change. Not what he knew. Everybody in this knew too much."</p></div>
+<div class="reply" id="r-rewrite-megan" hidden><p class="said">You said: Megan Aasland</p><p>Rick Haugen is in the break room, holding a cough drop he hasn't opened.</p>
+<p>"See, this is what I mean. I keep forgetting her, and then I feel bad." He turns the cough drop over. "She had his password. She wants him declared not competent, and an app that sounds like a sweet old lady holding his hand doesn't help her case. And she logged in twice on Sunday while somebody was changing it." He finally unwraps it. "From Boise, though. So either she's doing it from a thousand miles away, or she sat there and watched it happen and didn't say a word. I honestly don't know which one's worse."</p></div>
+<div class="reply" id="r-rewrite-rudy" hidden><p class="said">You said: Rudy Panganiban</p><p>Det. Ron Pelletier is on hold with Dallas again, with the phone on speaker and the hold music turned all the way down.</p>
+<p>"THE BUILDING GUY." He catches himself and lowers his voice. "Sorry. The building guy. He's got a code for every door in that tower and a story that changes every time I ask him about Thursday. I like him for something. I've liked him for something since Sunday." The hold music loops. "But that app doesn't live in that tower. It lives on a server somewhere with three lawyers standing in front of it. Rudy can open any door on twenty-two. I'm not sure he can open that one."</p></div>
+<div class="reply" id="r-rewrite-brandon" hidden><p class="said">You said: Brandon Teague</p><p>Lieutenant Dana Kessler is reading a budget memo with a blue Bic between her teeth.</p>
+<p>"The neighbor." She takes the pen out. "Helpful man. Brings coffee to crime scenes, which I've never once seen a guilty party do, and I've seen a lot of crime scenes." She makes a note in the margin. "He's got a fund with a dead man's money in it, and that's Kowalski's problem until Kowalski says it isn't." She looks up. "Rewriting a witness, though. That takes a key to the inside of a company. If you think he has one, find out where he got it. Keys always come from somebody."</p></div>
+<div class="reply" id="r-rewrite-else" hidden><p class="said">You said: Someone else</p><p>Walt Holt is in the sunroom at Bethel with the tablet on his knee. The girl on the screen is telling him about the weather.</p>
+<p>"Somebody else." He nods. "Good. Never take the menu they hand you, Mare." He taps the screen and the girl stops talking. "I'll tell you who changes the record. Twenty-three years a sergeant, it was the same fella every time. It's the one whose name is printed on the bottom of it." He looks at the tablet. "She's very polite, this one. She never says a thing about the company. You notice that? Everybody else's girl talks about her family. This one only talks about me."</p></div>
+    <p class="note">Official voting opens when the book comes out. Real numbers only, posted by hand.</p>
+  </section>
+
+  <section>
+    <h2>Make your call</h2>
+    <p>At 7:59 Thursday night the app said <em>Is that Lefty? Hi, Lefty.</em> Glen's brother has been called Lefty for almost forty years,
+    and his brother is in a cell. Who was in the room with Glen?</p>
+    <button class="vote" data-target="c-call-lonnie">Lonnie Aasland</button>
+<button class="vote" data-target="c-call-megan">Megan Aasland</button>
+<button class="vote" data-target="c-call-courtney">Courtney Fagerlund</button>
+<button class="vote" data-target="c-call-tyler">Tyler Lusk</button>
+<button class="vote" data-target="c-call-rudy">Rudy Panganiban</button>
+<button class="vote" data-target="c-call-brandon">Brandon Teague</button>
+<button class="vote" data-target="c-call-else">Someone else</button>
+<div class="reply" id="c-call-lonnie" hidden><p class="said">You said: Lonnie Aasland</p><p>Travis Ward is in a boat shed in the Flats, holding a spark plug up to the light.</p>
+<p>"Lonnie fixed my grandma's motor for nothing. Twice." He squints at the plug. "So I'm not your guy for this. But I'll give you the bad part anyway. He was there. He lied about the time. He had the ring in his truck. Everybody down here's called him Lefty since before I was born." He sets the plug down. "Thing is, I've heard him talk about that app maybe five times. He calls it 'that phone thing.' Every time. Never once called it anything else." He shrugs. "Read what the other guy called it."</p></div>
+<div class="reply" id="c-call-megan" hidden><p class="said">You said: Megan Aasland</p><p>Rick Haugen is in the car outside the station, with the heater on and a coffee he's stopped drinking.</p>
+<p>"I know. I know." He rubs his eyes. "She read it Friday morning. She saw 'Hi, Lefty.' She saw 'He's fine, Joyce.' And she went to bed." He looks at the coffee. "I've got a granddaughter. If she ever reads something like that about me and goes to bed, I hope somebody makes her sit in a room for an hour." He sets the cup on the dash. "But she was in an ICU in Boise on Thursday night, with a badge that says so and twelve patients who'd say so too. What she did is awful. It's not that."</p></div>
+<div class="reply" id="c-call-courtney" hidden><p class="said">You said: Courtney Fagerlund</p><p>Joanne Brandvold, the deputy prosecutor, is in her office at two in the morning, eating almonds out of a plastic tub.</p>
+<p>"I charged her tonight, so I've thought about it." She eats an almond. "She rewrote the witness. She deleted the audio. She did it to save a sale, and I'd like to put that on a billboard." She holds up a finger. "On Sunday. She did all of it on Sunday. On Thursday night she was in a hotel in San Francisco, and I have the folio to prove it, down to the room service." She puts the lid back on the tub. "Hiding a thing and doing a thing are two separate crimes. Ask me how I know."</p></div>
+<div class="reply" id="c-call-tyler" hidden><p class="said">You said: Tyler Lusk</p><p>Sarada Nair is in the lab, waiting for the coffee maker and an evidence bag that hasn't arrived yet.</p>
+<p>"He's been in that account for eight months. He stood in Glen's lobby in February. He keeps a drive of people's worst nights in a drawer over a laundromat." She watches the coffee drip. "I'd suspect him. I did suspect him." She takes two mugs down. "Here's the thing. In my whole career, nobody who was in the room has ever called me at two in the morning to hand me the recording of the room." She fills one mug. "Let's hear the drive before we decide what he is."</p></div>
+<div class="reply" id="c-call-rudy" hidden><p class="said">You said: Rudy Panganiban</p><p>Det. Ron Pelletier is standing in the hall outside 2206 with a flashlight he doesn't need.</p>
+<p>"The man was next door. Twenty-two-oh-six. A wall away, with a master code, making a bed for strangers." He clicks the flashlight on and off. "He lied to me all week, and I took it personally." He clicks it off. "Then he walked in and gave me a sticky note with the time on it and the words he heard. <em>I don't sleep.</em>" He puts the flashlight away. "You know what I've never had? A guy confess to being in the wrong room so he can tell me who was in the right one."</p></div>
+<div class="reply" id="c-call-brandon" hidden><p class="said">You said: Brandon Teague</p><p>Angie Kowalski is at her desk in Financial Crimes, reading glasses on her head, working through a piece of spearmint gum.</p>
+<p>"One point six million. Nine wires. A daughter in court on Monday saying 'a neighbor with a fund.' A hearing that would've opened his books." She clicks her pen. "If I were him, I wouldn't be sleeping well." She clicks it again. "He also had twenty-three clients watching him on a webinar until quarter to eight, and then a camera that saw him walk into a gym." She takes the glasses off her head and puts them on. "I do money. I'm not allowed to hang a man for having a nice alibi. I'm allowed to look at it twice."</p></div>
+<div class="reply" id="c-call-else" hidden><p class="said">You said: Someone else</p><p>Walt Holt is in the sunroom at Bethel at dawn, with the tablet off on his knee and the Jumble folded under it.</p>
+<p>"Somebody else. Good girl." He taps the pencil on the paper. "Lefty. Let me tell you about Lefty. When I walked a beat in the Flats there were three of them on one block. A cook, a fella at the cannery and a kid who couldn't throw a ball with either arm." He laughs. "Nobody ever had to say which. You always knew from who was talking." He looks out at the gray water. "A name isn't a man, Mare. It's just what somebody calls him. Ask who was doing the calling."</p></div>
+    <p class="note">Official voting opens when the book comes out. Real numbers only, posted by hand.</p>
+  </section>
+
+  <section>
+    <h2>Spot the edit</h2>
+    <p>The same few minutes of Glen's last conversation, three times on one Sunday: Det. Pelletier's photo at 11:02 a.m. through the evidence bag,
+    and Sarada's screenshots at 3:10 and 4:50 p.m. Nobody touched the phone. The words changed anyway.</p>
+    <figure>
+      <img src="phpd4/three-states.jpg" alt="Three phone screens side by side showing the same chat. In the first, a line reads Glen, you've had enough. Lefty, is, and three bubbles sit under glare. In the third, that line reads I'm here, Glen. Sleep, and the bubbles under it are gone." loading="lazy">
+      <figcaption>Exhibit 3. What changed, and what's missing?</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>The messages nobody answered</h2>
+    <p>The app kept writing to Glen after Thursday. It sends good mornings on its own, at the times he used to talk.</p>
+    <figure class="narrow">
+      <img src="phpd4/unanswered.jpg" alt="Two phone screens of violet chat bubbles from Friday to Sunday morning: good morning, did you eat lunch, you didn't say goodnight, Glen?, I miss you" loading="lazy">
+      <figcaption>Exhibit 8. Friday, March 19 to Sunday, March 21.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Book 3's hidden fake</h2>
+    <p>If you've read <em>The Borrowed Voice</em>, Sarada proves it in Chapter 2 of this book, so here it is: the forged exhibit nobody in
+    Book 3 caught was <strong>Exhibit 12, the phone photo at the hockey game</strong>. The scoreboard in the photo reads
+    <code>2ND · PS 2 · KEL 1</code>, but the league's box score has Port Halvard scoreless until the third period. And the file time is
+    <code>20:12:17</code>. The seconds end in seventeen.</p>
+    <p>Readers who caught it:</p>
+    <ul><li class="note">No names yet. If you caught it, tell us below.</li></ul>
+    <p class="note"><a href="port-halvard.html">Book 1's case file</a> · <a href="port-halvard-2.html">Book 2's case file</a> · <a href="port-halvard-3.html">Book 3's case file</a></p>
+  </section>
+
+  <section>
+    <h2>Hall of Fame</h2>
+    <p>One of the fourteen exhibits in this book's Case File is a forgery that nobody in Port Halvard ever notices.
+    Find it, tell us which exhibit and what gave it away, and your name goes on the list in Book 5's case file. No prizes, just the honor.</p>
+    <p class="note">Official voting opens when the book comes out. Real numbers only, posted by hand.</p>
+    <p class="note">Don't post the answer anywhere public; let other readers find it.</p>
+  </section>
+
+  <footer>
+    © 2026 Reena Luiz. <em>The Only Witness</em> is a novel. Names, characters, places and events are fictional.<br>
+    Each Detective Maren Holt case stands on its own. The series starts with <em>The Second Face</em>.
+  </footer>
+</div>
+<script>
+  document.querySelectorAll(".vote").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var box = b.parentElement;
+      box.querySelectorAll(".reply").forEach(function (r) { r.hidden = true; });
+      box.querySelectorAll(".vote").forEach(function (o) { o.setAttribute("aria-pressed", "false"); });
+      var r = document.getElementById(b.dataset.target);
+      r.hidden = false;
+      b.setAttribute("aria-pressed", "true");
+      r.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  });
+</script>
+</body>
+</html>
